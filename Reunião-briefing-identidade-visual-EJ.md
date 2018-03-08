@@ -22,5 +22,27 @@ Inspirações:
 Onde queremos chegar:  
 * Duolingo - https://pt.duolingo.com/  
 
-Mapas Culturais como referencia de saas  
+Mapas Culturais como referencia de saas:  
 * mapas.cultura.gov.br  
+
+Jogos:  
+* Two dots  
+* Limbo  
+* King of thieves  
+* Candy Crush (antipattern?)  
+
+Na reunião foi discutido que o foco do EJ é no usuário não engajado e não no gestor de conversas e nem no usuário apaixonado por tech, nem militante
+
+Planejamento:  
+* Produtos desenvolvidos (o que? pra que? pra quem?)  
+  - EJ generico  
+  - Plataforma de participação de crianças e adolescentes   
+* Marcas macro relacionadas  
+* Marcas micro relacionadas  
+* Publico alvo  
+* Atributos conceituais  
+
+
+Encaminhamentos:  
+* Heloise e Luíza vão trabalhar a proposta conceitual da identidade genérica do EJ para depois derivar para a Plataforma Criança Adolescentes  
+
