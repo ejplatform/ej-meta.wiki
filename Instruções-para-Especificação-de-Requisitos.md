@@ -61,7 +61,7 @@ Os principais artefatos de requisitos desta camada são:
 * [**Features**](https://www.scaledagileframework.com/features-and-capabilities/) (**FT**): Descrições de serviços que satisfazem as necessidades dos _stakeholders_. São definidas através de título, hipótese e critérios de aceitação;
 * [**Objetivos de Entrega**](https://www.scaledagileframework.com/pi-objectives/) (**PI**): Lista simplificada de metas técnicas e de negócio que são esperadas para a entrega do produto.
 
-## Camada de [Portfolio](https://www.scaledagileframework.com/portfolio-level/)
+### Camada de [Portfolio](https://www.scaledagileframework.com/portfolio-level/)
 
 Camada organizacional do projeto que objetiva garantir a entrega de valor de negócio. As definições de requisitos desta camada estabelecem as características do negócio e os produtos esperados do projeto.
 
