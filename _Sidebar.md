@@ -1,6 +1,6 @@
 # Documentações
 
-* _(Não há documentações)_
+* [Específicações de Requisitos de Software - 1ª Release](requisitos/srs_r1)
 
 # Guias
 
