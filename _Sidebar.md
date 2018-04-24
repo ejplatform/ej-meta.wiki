@@ -12,10 +12,12 @@
 
 # Síncronas
 
-1. [9 de Abril de 2018](2018_abril_9)
-1. [16 de Abril de 2018](2018_abril_16)
-1. [23 de Abril de 2018](2018_abril_23)
-1. [30 de Abril de 2018](2018_abril_30)
+1. [9 de Abril de 2018](log/sincrona/2018_abril_9)
+1. [16 de Abril de 2018](log/sincrona/2018_abril_16)
+1. [23 de Abril de 2018](log/sincrona/2018_abril_23)
+1. [30 de Abril de 2018](log/sincrona/2018_abril_30)
+1. [07 de Maio de 2018](log/sincrona/2018_maio_07)
+
 
 # Reuniões
 
