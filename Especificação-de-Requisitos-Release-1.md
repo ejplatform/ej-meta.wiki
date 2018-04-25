@@ -89,7 +89,8 @@ Funcionalidades são descrições de serviços contidos em uma épica que satisf
 | **e (2)**                      | permitir o controle de arquivos do canal |
 | **e (3)**                      | com a identidade visual definida para a PVPA |
 
-<!-- ### EmF-n: `<nome do serviço>`
+<!--
+### EmF-n: `<nome do serviço>`
 
 |                                |                             |
 |-------------------------------:|:----------------------------|
@@ -99,20 +100,21 @@ Funcionalidades são descrições de serviços contidos em uma épica que satisf
 | **com principal benefício de** | `<hipótese de benefício>`   |
 | **que deve ser capaz de (1)**  | `<critério de aceitação 1>` |
 | **e (2)**                      | `<critério de aceitação 2>` |
-| **e (n)**                      | `<critério de aceitação n>` | -->
+| **e (n)**                      | `<critério de aceitação n>` |
+-->
 
 ## Histórias de Usuário
 
 Histórias de usuário são descrições atômicas de uma determinada funcionalidade esperada pelo usuário do sistema. Para o contexto da primeira entrega, as histórias de usuário são:
 
-### E1F1H-1: Visualizar Página Inicial
+### E1F1H-01: Visualizar Página Inicial
 
-|                 |                             |
-|----------------:|:----------------------------|
-| **Utiizando o** | Gerenciamento de Páginas Estáticas |
-| **eu, como**    | Visitante                   |
-| **desejo**      | visualizar a página inicial |
-| **para**        | compreender o processo de participação |
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**     | Visitante                   |
+| **desejo**       | visualizar a página inicial |
+| **para**         | compreender o processo de participação |
 
 **Critérios de Aceitação**:
 
@@ -120,14 +122,14 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. Deve possuir um _link_ destacado para o Ambiente de Gestão;
 1. Deve seguir a identidade visual definida para a PVPA.
 
-### E1F1H-2: Atualizar Página Inicial
+### E1F1H-02: Atualizar Página Inicial
 
-|                 |                             |
-|----------------:|:----------------------------|
-| **Utiizando o** | Gerenciamento de Páginas Estáticas |
-| **eu, como**    | Gestor CPA                  |
-| **desejo**      | atualizar informações da página inicial |
-| **para**        | adaptar o conteúdo textual para o contexto atual |
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**     | Gestor CPA                  |
+| **desejo**       | atualizar informações da página inicial |
+| **para**         | adaptar o conteúdo textual para o contexto atual |
 
 **Critérios de Aceitação**:
 
@@ -144,14 +146,14 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. Deve ser possível visualizar os resultados das modificações da página inicial antes de salvar;
 1. Deve ser possível restaurar a versão anterior da página inicial.
 
-### E1F1H-3: Visualizar Página Sobre
+### E1F1H-03: Visualizar Página Sobre
 
-|                 |                             |
-|----------------:|:----------------------------|
-| **Utiizando o** | Gerenciamento de Páginas Estáticas |
-| **eu, como**    | Visitante                   |
-| **desejo**      | visualizar a página "sobre" |
-| **para**        | compreender mais sobre o projeto PVPA |
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**     | Visitante                   |
+| **desejo**       | visualizar a página "sobre" |
+| **para**         | compreender mais sobre o projeto PVPA |
 
 **Critérios de Aceitação**:
 
@@ -159,14 +161,14 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. ??;
 1. Deve seguir a identidade visual definida para a PVPA.
 
-### E1F1H-4: Atualizar Página Sobre
+### E1F1H-04: Atualizar Página Sobre
 
-|                 |                             |
-|----------------:|:----------------------------|
-| **Utiizando o** | Gerenciamento de Páginas Estáticas |
-| **eu, como**    | Gestor CPA                  |
-| **desejo**      | atualizar informações da página "sobre" |
-| **para**        | adaptar o conteúdo textual para o contexto atual |
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**     | Gestor CPA                  |
+| **desejo**       | atualizar informações da página "sobre" |
+| **para**         | adaptar o conteúdo textual para o contexto atual |
 
 **Critérios de Aceitação**:
 
@@ -176,14 +178,14 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. Deve ser possível visualizar os resultados das modificações da página "sobre" antes de salvar;
 1. Deve ser possível restaurar a versão anterior da página "sobre".
 
-### E1F1H-5: Manter Perguntas Frequentes
+### E1F1H-05: Manter Perguntas Frequentes
 
-|                 |                             |
-|----------------:|:----------------------------|
-| **Utiizando o** | Gerenciamento de Páginas Estáticas |
-| **eu, como**    | Gestor CPA                  |
-| **desejo**      | gerir as "perguntas frequentes" |
-| **para**        | definir respostas de perguntas úteis sobre a PVPA |
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**     | Gestor CPA                  |
+| **desejo**       | gerir as "perguntas frequentes" |
+| **para**         | definir respostas de perguntas úteis sobre a PVPA |
 
 **Critérios de Aceitação**:
 
@@ -205,14 +207,14 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. Deve ser possível atualizar os valores de uma determinada pergunta frequente;
 1. Deve ser possível visualizar uma lista de todas as perguntas frequentes registradas;
 
-### E1F1H-6: Visualizar Página Perguntas Frequentes
+### E1F1H-06: Visualizar Página Perguntas Frequentes
 
-|                 |                             |
-|----------------:|:----------------------------|
-| **Utiizando o** | Gerenciamento de Páginas Estáticas |
-| **eu, como**    | Visitante                   |
-| **desejo**      | visualizar a página "perguntas frequentes" |
-| **para**        | sanar dúvidas acerca da PVPA |
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**     | Visitante                   |
+| **desejo**       | visualizar a página "perguntas frequentes" |
+| **para**         | sanar dúvidas acerca da PVPA |
 
 **Critérios de Aceitação**:
 
@@ -221,44 +223,107 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. A pesquisa de perguntas deve levar em consideração o conteúdo descrito no campo "Pergunta" das perguntas frequentes exibidas;
 1. Deve seguir a identidade visual definida para a PVPA.
 
-### E1F1H-7: Visualizar Página Termos de Uso
+### E1F1H-07: Visualizar Página Termos de Uso
 
-|                 |                             |
-|----------------:|:----------------------------|
-| **Utiizando o** | Gerenciamento de Páginas Estáticas |
-| **eu, como**    | Visitante                   |
-| **desejo**      | visualizar a página "termos de uso" |
-| **para**        | avaliar quais as condições de uso da PVPA |
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**     | Visitante                   |
+| **desejo**       | visualizar a página "termos de uso" |
+| **para**         | avaliar quais as condições de uso da PVPA |
 
 **Critérios de Aceitação**:
 
 1. Deve descrever os Termos de Uso da PVPA;
 1. Deve seguir a identidade visual definida para a PVPA.
 
-### E1F1H-8: Atualizar Termos de Uso
+### E1F2H-01: Cadastrar Conta com E-mail & Senha
 
-|                 |                             |
-|----------------:|:----------------------------|
-| **Utiizando o** | Gerenciamento de Páginas Estáticas |
-| **eu, como**    | Gestor CPA                  |
-| **desejo**      | atualizar os termos de uso da PVPA |
-| **para**        | adaptar o conteúdo textual para o contexto atual |
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Contas     |
+| **eu, como**     | Visitante                   |
+| **desejo**       | me registrar na PVPA        |
+| **para**         | utilizar os recursos da plataforma |
 
 **Critérios de Aceitação**:
 
-1. Deve fornecer um campo editável em síntaxe Markdown de "Termos de Uso";
-1. O campo acima deve atualizar o segmento de informação da página "Termos de Uso";
-1. Deve ser possível visualizar os resultados das modificações da página "Termos de Uso" antes de salvar;
-1. Deve ser possível restaurar a versão anterior dos termos de uso.
+1. O formulário para cadastro deve possuir o campo "Nome";
+1. O campo "Nome" não pode ser menor que 5 caracteres;
+1. O campo "Nome" não pode ser maior que 80 caracteres;
+1. O campo "Nome" deve ser obrigatório;
+1. O campo "Nome" deve conter apenas caracteres alfabéticos;
+1. O formulário para cadastro deve possuir o campo "Apelido";
+1. O campo "Apelido" não pode ser menor que 5 caracteres;
+1. O campo "Apelido" não pode ser maior que 20 caracteres;
+1. O campo "Apelido" deve ser obrigatório;
+1. O campo "Apelido" deve ser único;
+1. O campo "Apelido" deve conter apenas caracteres alfanuméricos;
+1. O formulário para cadastro deve possuir o campo "E-mail";
+1. O campo "E-mail" não pode ser menor que 5 caracteres;
+1. O campo "E-mail" não pode ser maior que 50 caracteres;
+1. O campo "E-mail" deve ser obrigatório;
+1. O campo "E-mail" deve ser único;
+1. O campo "E-mail" deve possuir máscara de e-mail (ex: `meu@email.com` é válido, `meuemail@.com` não);
+1. O formulário para cadastro deve possuir o campo "Senha";
+1. O campo "Senha" não pode ser menor que 6 caracteres;
+1. O campo "Senha" não pode ser maior que 30 caracteres;
+1. O campo "Senha" deve ser obrigatório;
+1. O conteúdo visível no campo "Senha" deve ser substituído por `*`;
+1. O formulário para cadastro deve possuir o campo "Confirmar Senha";
+1. O campo "Confirmar Senha" possui os critérios equivalentes ao campo "Senha";
+1. O conteúdo do campo "Confirmar Senha" é considerado válido quando equivale ao conteúdo do campo "Senha";
+1. O formulário para cadastro deve possuir o _checkbox_ "Concordo com os Termos de Uso";
+1. O conteúdo textual "Termos de Uso" do _checkbox_ "Concordo com os Termos de Uso" deve ser um _link_ que abre uma nova aba para a página "Termos de Uso";
+1. O _checkbox_ "Concordo com os Termos de Uso" é válido apenas se assinalado;
+1. Em caso de cadastro válido, o acesso aos recursos restritos da PVPA deve ser concedido;
+1. Deve seguir a identidade visual definida para a PVPA.
 
-<!-- ### E1F1H-2: `<título da história>`
+### E1F2H-02: Logar com E-mail & Senha
 
-|                 |                             |
-|----------------:|:----------------------------|
-| **Utiizando o** | `<nome do serviço>`         |
-| **eu, como**    | `<papel>`                   |
-| **desejo**      | `<nome do serviço>`         |
-| **para que**    | `<descrição do serviço>`    |
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Contas     |
+| **eu, como**     | Visitante                   |
+| **desejo**       | logar na PVPA               |
+| **para**         | utilizar os recursos da plataforma |
+
+**Critérios de Aceitação**:
+
+1. O formulário para login deve possuir o campo "Apelido ou E-mail";
+1. O campo "Apelido ou E-mail" não pode ser menor que 5 caracteres;
+1. O campo "Apelido ou E-mail" não pode ser maior que 50 caracteres;
+1. O campo "Apelido ou E-mail" deve ser obrigatório;
+1. O formulário para login deve possuir o campo "Senha";
+1. O campo "Senha" não pode ser menor que 6 caracteres;
+1. O campo "Senha" não pode ser maior que 30 caracteres;
+1. O campo "Senha" deve ser obrigatório;
+1. O conteúdo visível no campo "Senha" deve ser substituído por `*`;
+1. Deve seguir a identidade visual definida para a PVPA.
+
+### E1F2H-03: Cadastrar/Logar através de Redes Sociais
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Contas     |
+| **eu, como**     | Visitante                   |
+| **desejo**       | Acessar a PVPA com minha conta de rede social |
+| **para**         | utilizar os recursos da plataforma |
+
+**Critérios de Aceitação**:
+
+1. Na página de Login deve existir um botão de integração com a rede social Google;
+1. Na página de Login deve existir um botão de integração com a rede social Facebook;
+1. Na página de Login deve existir um botão de integração com a rede social Twitter.
+
+### E1F2H-04: Visualizar Perfil
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Contas     |
+| **eu, como**     | Usuário                     |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
 
 **Critérios de Aceitação**:
 
@@ -266,17 +331,244 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. `<critério 2>`
 1. `<critério n>`
 
-### EmFoH-n: `<título da história>`
+### E1F2H-05: Atualizar Perfil
 
-|                 |                             |
-|----------------:|:----------------------------|
-| **Utiizando o** | `<nome do serviço>`         |
-| **eu, como**    | `<papel>`                   |
-| **desejo**      | `<nome do serviço>`         |
-| **para que**    | `<descrição do serviço>`    |
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Contas     |
+| **eu, como**     | Usuário                     |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
 
 **Critérios de Aceitação**:
 
 1. `<critério 1>`
 1. `<critério 2>`
-1. `<critério n>` -->
+1. `<critério n>`
+
+### E1F2H-06: Deletar Perfil
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Contas     |
+| **eu, como**     | Usuário                     |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E1F3H-01: Criar Conversa
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Conversas  |
+| **eu, como**     | `<papel>`                   |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E1F3H-02: Visualizar Conversas
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Conversas  |
+| **eu, como**     | `<papel>`                   |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E1F3H-03: Atualizar Conversa
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Conversas  |
+| **eu, como**     | `<papel>`                   |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E1F3H-04: Encerrar Conversa
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Conversas  |
+| **eu, como**     | `<papel>`                   |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E1F3H-05: Criar Comentário
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Conversas  |
+| **eu, como**     | `<papel>`                   |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E1F3H-06: Visualizar Comentários
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Conversas  |
+| **eu, como**     | `<papel>`                   |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E1F3H-07: Validar Comentários
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Conversas  |
+| **eu, como**     | `<papel>`                   |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E1F3H-08: Votar em Comentário
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Conversas  |
+| **eu, como**     | `<papel>`                   |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E1F3H-09: Visualizar _Clusters_ de Opinião
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Conversas  |
+| **eu, como**     | `<papel>`                   |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E1F3H-10: Visualizar Observatório da Conversa
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Gerenciamento de Conversas  |
+| **eu, como**     | `<papel>`                   |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E2F1-H01: Visualizar Painel Informativo
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando a** | Plataforma de Comunicação   |
+| **eu, como**     | Gestor CPA                  |
+| **desejo**       | visualizar minha página informativa |
+| **para**         | identificar meus canais de comunicação |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E2F1-H02: Utilizar Canal Restrito da CPA
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando a** | Plataforma de Comunicação   |
+| **eu, como**     | Gestor CPA                  |
+| **desejo**       | utilizar o canal restrito da CPA |
+| **para**         | conversar com a CONANDA e SNDCA |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+### E2F1-H03: Gerenciar Canais da CPA
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando a** | Plataforma de Comunicação   |
+| **eu, como**     | Gestor CPA                  |
+| **desejo**       | gerenciar canais da CPA     |
+| **para**         | disponibilizar ambientes de comunicação para diferentes perfis da CPA |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+
+<!--
+### EmFoH-n: `<título da história>`
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | `<nome do serviço>`         |
+| **eu, como**     | `<papel>`                   |
+| **desejo**       | `<descrição da história>`   |
+| **para que**     | `<valor da história>`       |
+
+**Critérios de Aceitação**:
+
+1. `<critério 1>`
+1. `<critério 2>`
+1. `<critério n>`
+-->
