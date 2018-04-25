@@ -111,13 +111,145 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 |----------------:|:----------------------------|
 | **Utiizando o** | Gerenciamento de Páginas Estáticas |
 | **eu, como**    | Visitante                   |
-| **desejo**      | Acessar a Página Inicial    |
+| **desejo**      | visualizar a página inicial |
 | **para**        | compreender o processo de participação |
 
 **Critérios de Aceitação**:
 
-1. Deve descrever as 3 dimensões de participação;
+1. Deve descrever as 4 fases de interação;
 1. Deve possuir um _link_ destacado para o Ambiente de Gestão;
+1. Deve seguir a identidade visual definida para a PVPA.
+
+### E1F1H-2: Atualizar Página Inicial
+
+|                 |                             |
+|----------------:|:----------------------------|
+| **Utiizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**    | Gestor CPA                  |
+| **desejo**      | atualizar informações da página inicial |
+| **para**        | adaptar o conteúdo textual para o contexto atual |
+
+**Critérios de Aceitação**:
+
+1. Deve fornecer um campo editável em síntaxe Markdown de "introdução sobre a PVPA";
+1. O campo acima deve atualizar o primeiro segmento de informação da página inicial;
+1. Deve fornecer um campo editável em síntaxe Markdown de "processo de participação na PVPA";
+1. O campo acima deve atualizar o segundo segmento de informação da página inicial;
+1. Deve fornecer um campo editável em síntaxe Markdown de "cabeçalho do painel de conversas";
+1. O campo acima deve atualizar o cabeçalho do terceiro segmento de informação da página inicial;
+1. Deve fornecer um campo editável em síntaxe Markdown de "rodapé da página inicial";
+1. O campo acima deve atualizar o último segmento de informação da página inicial;
+1. Deve fornecer um campo editável em síntaxe Markdown de "rodapé da PVPA";
+1. O campo acima deve atualizar o rodapé de todas as páginas do sistema;
+1. Deve ser possível visualizar os resultados das modificações da página inicial antes de salvar;
+1. Deve ser possível restaurar a versão anterior da página inicial.
+
+### E1F1H-3: Visualizar Página Sobre
+
+|                 |                             |
+|----------------:|:----------------------------|
+| **Utiizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**    | Visitante                   |
+| **desejo**      | visualizar a página "sobre" |
+| **para**        | compreender mais sobre o projeto PVPA |
+
+**Critérios de Aceitação**:
+
+1. ??;
+1. ??;
+1. Deve seguir a identidade visual definida para a PVPA.
+
+### E1F1H-4: Atualizar Página Sobre
+
+|                 |                             |
+|----------------:|:----------------------------|
+| **Utiizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**    | Gestor CPA                  |
+| **desejo**      | atualizar informações da página "sobre" |
+| **para**        | adaptar o conteúdo textual para o contexto atual |
+
+**Critérios de Aceitação**:
+
+1. Deve fornecer um campo editável em síntaxe Markdown de "???";
+1. O campo acima deve atualizar o ??????? da página "sobre";
+1. ??;
+1. Deve ser possível visualizar os resultados das modificações da página "sobre" antes de salvar;
+1. Deve ser possível restaurar a versão anterior da página "sobre".
+
+### E1F1H-5: Manter Perguntas Frequentes
+
+|                 |                             |
+|----------------:|:----------------------------|
+| **Utiizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**    | Gestor CPA                  |
+| **desejo**      | gerir as "perguntas frequentes" |
+| **para**        | definir respostas de perguntas úteis sobre a PVPA |
+
+**Critérios de Aceitação**:
+
+1. Uma pergunta frequente deve possuir o campo "Pergunta";
+1. O campo "Pergunta" não pode ser menor que 5 caracteres;
+1. O campo "Pergunta" não pode ser maior que 100 caracteres;
+1. O campo "Pergunta" deve ser obrigatório;
+1. O campo "Pergunta" deve possuir a síntaxe Markdown;
+1. Uma pergunta frequente deve possuir o campo "Resposta";
+1. O campo "Resposta" não pode ser menor que 5 caracteres;
+1. O campo "Resposta" deve ser obrigatório;
+1. O campo "Resposta" deve possuir a síntaxe Markdown;
+1. Uma pergunta frequente deve possuir o campo "Visível?";
+1. O campo "Visível?" deve possuir as opções `Sim` e `Não`;
+1. O campo "Visível?" deve possuir opção padrão `Sim`;
+1. Deve ser possível criar pergunta frequente;
+1. Deve ser possível remover uma determinada pergunta frequente;
+1. Deve ser possível visualizar os valores de uma determinada pergunta frequente;
+1. Deve ser possível atualizar os valores de uma determinada pergunta frequente;
+1. Deve ser possível visualizar uma lista de todas as perguntas frequentes registradas;
+
+### E1F1H-6: Visualizar Página Perguntas Frequentes
+
+|                 |                             |
+|----------------:|:----------------------------|
+| **Utiizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**    | Visitante                   |
+| **desejo**      | visualizar a página "perguntas frequentes" |
+| **para**        | sanar dúvidas acerca da PVPA |
+
+**Critérios de Aceitação**:
+
+1. Deve possuir uma lista das perguntas frequentes definidas com o valor para o campo "Visível?" como `Sim`;
+1. Deve possuir uma barra de pesquisa de perguntas;
+1. A pesquisa de perguntas deve levar em consideração o conteúdo descrito no campo "Pergunta" das perguntas frequentes exibidas;
+1. Deve seguir a identidade visual definida para a PVPA.
+
+### E1F1H-7: Visualizar Página Termos de Uso
+
+|                 |                             |
+|----------------:|:----------------------------|
+| **Utiizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**    | Visitante                   |
+| **desejo**      | visualizar a página "termos de uso" |
+| **para**        | avaliar quais as condições de uso da PVPA |
+
+**Critérios de Aceitação**:
+
+1. Deve descrever os Termos de Uso da PVPA;
+1. Deve seguir a identidade visual definida para a PVPA.
+
+### E1F1H-8: Atualizar Termos de Uso
+
+|                 |                             |
+|----------------:|:----------------------------|
+| **Utiizando o** | Gerenciamento de Páginas Estáticas |
+| **eu, como**    | Gestor CPA                  |
+| **desejo**      | atualizar os termos de uso da PVPA |
+| **para**        | adaptar o conteúdo textual para o contexto atual |
+
+**Critérios de Aceitação**:
+
+1. Deve fornecer um campo editável em síntaxe Markdown de "Termos de Uso";
+1. O campo acima deve atualizar o segmento de informação da página "Termos de Uso";
+1. Deve ser possível visualizar os resultados das modificações da página "Termos de Uso" antes de salvar;
+1. Deve ser possível restaurar a versão anterior dos termos de uso.
 
 <!-- ### E1F1H-2: `<título da história>`
 
