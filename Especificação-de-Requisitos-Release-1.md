@@ -111,7 +111,7 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. Deve seguir a identidade visual definida para a PVPA.
 
 
-### E1F1H-03: Visualizar Página Sobre
+### E1F1H-02: Visualizar Página Sobre
 
 |                  |                             |
 |-----------------:|:----------------------------|
@@ -125,7 +125,7 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. Deve conter informações mais detalhadas sobre o processo participativo
 1. Deve seguir a identidade visual definida para a PVPA.
 
-### E1F1H-04: Atualizar Página Sobre
+### E1F1H-03: Atualizar Página Sobre
 
 |                  |                             |
 |-----------------:|:----------------------------|
@@ -141,7 +141,7 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. Deve ser possível visualizar os resultados das modificações da página "sobre" antes de salvar;
 1. Deve ser possível restaurar a versão anterior da página "sobre".
 
-### E1F1H-05: Manter Perguntas Frequentes
+### E1F1H-04: Manter Perguntas Frequentes
 
 |                  |                             |
 |-----------------:|:----------------------------|
@@ -160,7 +160,7 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 
 
 
-### E1F1H-07: Visualizar Página Termos de Uso
+### E1F1H-05: Visualizar Página Termos de Uso
 
 |                  |                             |
 |-----------------:|:----------------------------|
@@ -328,7 +328,7 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 
 
 
-### E1F3H-04: Encerrar Conversa
+### E1F3H-03: Encerrar Conversa
 
 |                  |                             |
 |-----------------:|:----------------------------|
@@ -343,7 +343,7 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. A conversa é exibida como encerrada para os outros usuários
 1. Outros usuários não conseguem inserir comentários ou votos
 
-### E1F3H-05: Criar Comentário
+### E1F3H-04: Criar Comentário
 
 |                  |                             |
 |-----------------:|:----------------------------|
@@ -358,7 +358,7 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. O comentário aparece para os outros usuários
 
 
-### E1F3H-06: Visualizar Comentários
+### E1F3H-05: Visualizar Comentários
 
 |                  |                             |
 |-----------------:|:----------------------------|
@@ -370,11 +370,9 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 **Critérios de Aceitação**:
 
 1. Ao listar os comentários o desempenho deles na conversa é exibido
-1. `<critério 2>`
-1. `<critério n>`
 
 
-### E1F3H-08: Votar em Comentário
+### E1F3H-06: Votar em Comentário
 
 |                  |                             |
 |-----------------:|:----------------------------|
@@ -493,3 +491,10 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 **Critérios de Aceitação**:
 
 1. mensagem enviada com sucesso
+
+
+
+
+
+
+
