@@ -1,6 +1,7 @@
 # Documentos
 
 * [Específicação de Requisitos de Software - 1ª Release](Especificação-de-Requisitos-Release-1)
+* [_Game Design Document_](gdd)
 
 # Guias
 
