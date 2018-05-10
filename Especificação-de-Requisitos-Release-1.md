@@ -89,19 +89,6 @@ Funcionalidades são descrições de serviços contidos em uma épica que satisf
 | **e (2)**                      | permitir o controle de arquivos do canal |
 | **e (3)**                      | com a identidade visual definida para a PVPA |
 
-<!--
-### EmF-n: `<nome do serviço>`
-
-|                                |                             |
-|-------------------------------:|:----------------------------|
-| **Funcionalidade da**          | `<épica>`                   |
-| **o**                          | `<nome do serviço>`         |
-| **é um serviço que**           | `<descrição do serviço>`    |
-| **com principal benefício de** | `<hipótese de benefício>`   |
-| **que deve ser capaz de (1)**  | `<critério de aceitação 1>` |
-| **e (2)**                      | `<critério de aceitação 2>` |
-| **e (n)**                      | `<critério de aceitação n>` |
--->
 
 ## Histórias de Usuário
 
@@ -118,35 +105,13 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 
 **Critérios de Aceitação**:
 
-1. Deve descrever as 4 fases de interação;
+1. Deve descrever os 3 espaços de interação;
 1. Deve possuir um _link_ destacado para o Ambiente de Gestão;
+1. Deve possuir destaque para a Plataforma de Comunicação
 1. Deve seguir a identidade visual definida para a PVPA.
 
-### E1F1H-02: Atualizar Página Inicial
 
-|                  |                             |
-|-----------------:|:----------------------------|
-| **Utilizando o** | Gerenciamento de Páginas Estáticas |
-| **eu, como**     | Gestor CPA                  |
-| **desejo**       | atualizar informações da página inicial |
-| **para**         | adaptar o conteúdo textual para o contexto atual |
-
-**Critérios de Aceitação**:
-
-1. Deve fornecer um campo editável em síntaxe Markdown de "introdução sobre a PVPA";
-1. O campo acima deve atualizar o primeiro segmento de informação da página inicial;
-1. Deve fornecer um campo editável em síntaxe Markdown de "processo de participação na PVPA";
-1. O campo acima deve atualizar o segundo segmento de informação da página inicial;
-1. Deve fornecer um campo editável em síntaxe Markdown de "cabeçalho do painel de conversas";
-1. O campo acima deve atualizar o cabeçalho do terceiro segmento de informação da página inicial;
-1. Deve fornecer um campo editável em síntaxe Markdown de "rodapé da página inicial";
-1. O campo acima deve atualizar o último segmento de informação da página inicial;
-1. Deve fornecer um campo editável em síntaxe Markdown de "rodapé da PVPA";
-1. O campo acima deve atualizar o rodapé de todas as páginas do sistema;
-1. Deve ser possível visualizar os resultados das modificações da página inicial antes de salvar;
-1. Deve ser possível restaurar a versão anterior da página inicial.
-
-### E1F1H-03: Visualizar Página Sobre
+### E1F1H-02: Visualizar Página Sobre
 
 |                  |                             |
 |-----------------:|:----------------------------|
@@ -157,11 +122,10 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 
 **Critérios de Aceitação**:
 
-1. ??;
-1. ??;
+1. Deve conter informações mais detalhadas sobre o processo participativo
 1. Deve seguir a identidade visual definida para a PVPA.
 
-### E1F1H-04: Atualizar Página Sobre
+### E1F1H-03: Atualizar Página Sobre
 
 |                  |                             |
 |-----------------:|:----------------------------|
@@ -172,13 +136,12 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 
 **Critérios de Aceitação**:
 
-1. Deve fornecer um campo editável em síntaxe Markdown de "???";
-1. O campo acima deve atualizar o ??????? da página "sobre";
-1. ??;
+1. Deve fornecer um campo editável em síntaxe Markdown;
+1. O campo acima deve atualizar o texto da página "sobre";
 1. Deve ser possível visualizar os resultados das modificações da página "sobre" antes de salvar;
 1. Deve ser possível restaurar a versão anterior da página "sobre".
 
-### E1F1H-05: Manter Perguntas Frequentes
+### E1F1H-04: Manter Perguntas Frequentes
 
 |                  |                             |
 |-----------------:|:----------------------------|
@@ -189,41 +152,15 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 
 **Critérios de Aceitação**:
 
-1. Uma pergunta frequente deve possuir o campo "Pergunta";
-1. O campo "Pergunta" não pode ser menor que 5 caracteres;
-1. O campo "Pergunta" não pode ser maior que 100 caracteres;
-1. O campo "Pergunta" deve ser obrigatório;
-1. O campo "Pergunta" deve possuir a síntaxe Markdown;
-1. Uma pergunta frequente deve possuir o campo "Resposta";
-1. O campo "Resposta" não pode ser menor que 5 caracteres;
-1. O campo "Resposta" deve ser obrigatório;
-1. O campo "Resposta" deve possuir a síntaxe Markdown;
-1. Uma pergunta frequente deve possuir o campo "Visível?";
-1. O campo "Visível?" deve possuir as opções `Sim` e `Não`;
-1. O campo "Visível?" deve possuir opção padrão `Sim`;
-1. Deve ser possível criar pergunta frequente;
-1. Deve ser possível remover uma determinada pergunta frequente;
-1. Deve ser possível visualizar os valores de uma determinada pergunta frequente;
-1. Deve ser possível atualizar os valores de uma determinada pergunta frequente;
-1. Deve ser possível visualizar uma lista de todas as perguntas frequentes registradas;
+1. Deve fornecer um campo editável em síntaxe Markdown;
+1. O campo acima deve atualizar o texto da página "perguntas frequentes";
+1. Deve ser possível visualizar os resultados das modificações da página "perguntas frequentes" antes de salvar;
+1. Deve ser possível restaurar a versão anterior da página "perguntas frequentes".
 
-### E1F1H-06: Visualizar Página Perguntas Frequentes
 
-|                  |                             |
-|-----------------:|:----------------------------|
-| **Utilizando o** | Gerenciamento de Páginas Estáticas |
-| **eu, como**     | Visitante                   |
-| **desejo**       | visualizar a página "perguntas frequentes" |
-| **para**         | sanar dúvidas acerca da PVPA |
 
-**Critérios de Aceitação**:
 
-1. Deve possuir uma lista das perguntas frequentes definidas com o valor para o campo "Visível?" como `Sim`;
-1. Deve possuir uma barra de pesquisa de perguntas;
-1. A pesquisa de perguntas deve levar em consideração o conteúdo descrito no campo "Pergunta" das perguntas frequentes exibidas;
-1. Deve seguir a identidade visual definida para a PVPA.
-
-### E1F1H-07: Visualizar Página Termos de Uso
+### E1F1H-05: Visualizar Página Termos de Uso
 
 |                  |                             |
 |-----------------:|:----------------------------|
@@ -322,6 +259,7 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Contas     |
 | **eu, como**     | Usuário                     |
+<<<<<<< HEAD
 | **desejo**       | visualizar meu perfil       |
 | **para**         | recordar quais informações adicionei na PVPA |
 
@@ -340,6 +278,14 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. Deve apresentar a mini biografia do usuário do perfil;
 1. Deve disponibilizar o botão "Fazer Logout";
 1. Deve disponibilizar o botão "Deletar Perfil";
+=======
+| **desejo**       | visualizar minhas informações pessoais e dados sobre minha participação   |
+| **para que**     | acessar com facilidade os canais e as conversas em que estou participando       |
+
+**Critérios de Aceitação**:
+
+1. Deve visualizar a página de perfil com as informações pessoais, as conversas e canais que participo;
+>>>>>>> 779dc06f331bdb4833ab094cc0b77b43b95ad2e3
 1. Deve seguir a identidade visual definida para a PVPA.
 
 ### E1F2H-05: Atualizar Meu Perfil
@@ -348,6 +294,7 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Contas     |
 | **eu, como**     | Usuário                     |
+<<<<<<< HEAD
 | **desejo**       | atualizar as informações do meu perfil |
 | **para**         | corrigir ou modificar minhas informações defasadas |
 
@@ -395,6 +342,16 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. O campo "Mini Biografia" não pode ser maior que 300 caracteres;
 
 > TODO: Se Cidade, Estado, País, Identidade de Gênero, Cor/Raça ou Movimento/Partido for restrita em uma lista de opções, deve atualizar os critérios de aceitação com a lista definida
+=======
+| **desejo**       | editar minhas informações pessoais   |
+| **para que**     | possa criar minha persona pública e completar os dados de perfil      |
+
+**Critérios de Aceitação**:
+
+1. Os campos são editáveis quando o usário pede para editar
+1. Os campos estão salvando corretamente
+1. A informação atualizada do campo é exibida na página de perfil
+>>>>>>> 779dc06f331bdb4833ab094cc0b77b43b95ad2e3
 
 ### E1F2H-06: Deletar Perfil
 
@@ -402,6 +359,7 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Contas     |
 | **eu, como**     | Usuário                     |
+<<<<<<< HEAD
 | **desejo**       | remover meu registro da PVPA |
 | **para**         | desvincular as minhas informações da plataforma |
 
@@ -409,215 +367,215 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 
 1. Deve possuir um conteúdo textual que descreve as consequências de remover o perfil;
 1. A confirmação de remoção deve ser a senha do usuário.
+=======
+| **desejo**       | deletar meu perfil   |
+| **para que**     | meu perfil não seja mais visível aos demais e eu não participe mais de canais e conversas       |
+
+**Critérios de Aceitação**:
+
+1. Quando deletado meu usuário não aceita mais login
+
+>>>>>>> 779dc06f331bdb4833ab094cc0b77b43b95ad2e3
 
 ### E1F3H-01: Criar Conversa
 
 |                  |                             |
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Conversas  |
-| **eu, como**     | `<papel>`                   |
-| **desejo**       | `<descrição da história>`   |
-| **para que**     | `<valor da história>`       |
+| **eu, como**     | membro do Grupo Gestor da Plataforma                   |
+| **desejo**       | criar uma nova conversa   |
+| **para que**     | usuários em geral possam participar comentando e votando em comentários dentro do tema da conversa       |
 
 **Critérios de Aceitação**:
 
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
+1. A criação da conversa repercute com sucesso na tela de criação
+1. A conversa é exibida para os usuários
+
 
 ### E1F3H-02: Visualizar Conversas
 
 |                  |                             |
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Conversas  |
-| **eu, como**     | `<papel>`                   |
-| **desejo**       | `<descrição da história>`   |
-| **para que**     | `<valor da história>`       |
+| **eu, como**     | Usuário                   |
+| **desejo**       | visualizar e conhecer quais são as conversas existentes (atuais e passadas)   |
+| **para que**     | decidir em qual conversa quero participar       |
 
 **Critérios de Aceitação**:
 
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
+1. As conversas são exibidas
+1. As informações sobre a conversa são exibidas como comentários e votos
 
-### E1F3H-03: Atualizar Conversa
+
+
+
+### E1F3H-03: Encerrar Conversa
 
 |                  |                             |
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Conversas  |
-| **eu, como**     | `<papel>`                   |
-| **desejo**       | `<descrição da história>`   |
-| **para que**     | `<valor da história>`       |
+| **eu, como**     | membro do Grupo Gestor da Plataforma                   |
+| **desejo**       | encerrar uma conversa existente   |
+| **para que**     | a conversa apareça com status de encerrada, dê destaque para os resultados e não possibilite mais novos comentários ou votos       |
 
 **Critérios de Aceitação**:
 
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
+1. O encerramento da conversa repercute com sucesso
+1. A conversa é exibida como encerrada para os outros usuários
+1. Outros usuários não conseguem inserir comentários ou votos
 
-### E1F3H-04: Encerrar Conversa
+### E1F3H-04: Criar Comentário
 
 |                  |                             |
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Conversas  |
-| **eu, como**     | `<papel>`                   |
-| **desejo**       | `<descrição da história>`   |
-| **para que**     | `<valor da história>`       |
+| **eu, como**     | Usuário                   |
+| **desejo**       | criar um novo comentário dentro de uma conversa qualquer   |
+| **para que**     | expressar um ponto de vista através de um comentário que poderá ser visto e votado pelos demais participantes, influenciando o debate       |
 
 **Critérios de Aceitação**:
 
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
+1. O comentário é aceito e repercute positivamente na interface
+1. O comentário aparece para os outros usuários
 
-### E1F3H-05: Criar Comentário
+
+### E1F3H-05: Visualizar Comentários
 
 |                  |                             |
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Conversas  |
-| **eu, como**     | `<papel>`                   |
-| **desejo**       | `<descrição da história>`   |
-| **para que**     | `<valor da história>`       |
+| **eu, como**     | Usuário`                   |
+| **desejo**       | visualizar os seus comentários dentro de uma conversa   |
+| **para que**     | possibilitar que os usuários possam conhecer e ler os seus comentários já criados dentro de uma conversa       |
 
 **Critérios de Aceitação**:
 
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
+1. Ao listar os comentários o desempenho deles na conversa é exibido
 
-### E1F3H-06: Visualizar Comentários
+
+### E1F3H-06: Votar em Comentário
 
 |                  |                             |
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Conversas  |
-| **eu, como**     | `<papel>`                   |
-| **desejo**       | `<descrição da história>`   |
-| **para que**     | `<valor da história>`       |
+| **eu, como**     | qualquer usuário                   |
+| **desejo**       | votar em um comentário dentro de uma conversa   |
+| **para que**     | opinar (concordo/ discordo/ indeciso) sobre os comentários e assim influenciar a votação geral       |
 
 **Critérios de Aceitação**:
 
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
+1. Ao votar o próximo comentário é exibido
+1. O comentário votado não é exibido novamente
 
-### E1F3H-07: Validar Comentários
 
-|                  |                             |
-|-----------------:|:----------------------------|
-| **Utilizando o** | Gerenciamento de Conversas  |
-| **eu, como**     | `<papel>`                   |
-| **desejo**       | `<descrição da história>`   |
-| **para que**     | `<valor da história>`       |
 
-**Critérios de Aceitação**:
 
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
 
-### E1F3H-08: Votar em Comentário
 
-|                  |                             |
-|-----------------:|:----------------------------|
-| **Utilizando o** | Gerenciamento de Conversas  |
-| **eu, como**     | `<papel>`                   |
-| **desejo**       | `<descrição da história>`   |
-| **para que**     | `<valor da história>`       |
-
-**Critérios de Aceitação**:
-
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
-
-### E1F3H-09: Visualizar _Clusters_ de Opinião
-
-|                  |                             |
-|-----------------:|:----------------------------|
-| **Utilizando o** | Gerenciamento de Conversas  |
-| **eu, como**     | `<papel>`                   |
-| **desejo**       | `<descrição da história>`   |
-| **para que**     | `<valor da história>`       |
-
-**Critérios de Aceitação**:
-
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
-
-### E1F3H-10: Visualizar Observatório da Conversa
-
-|                  |                             |
-|-----------------:|:----------------------------|
-| **Utilizando o** | Gerenciamento de Conversas  |
-| **eu, como**     | `<papel>`                   |
-| **desejo**       | `<descrição da história>`   |
-| **para que**     | `<valor da história>`       |
-
-**Critérios de Aceitação**:
-
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
-
-### E2F1-H01: Visualizar Painel Informativo
+### E2F1-H01: Visualizar Diretório
 
 |                  |                             |
 |-----------------:|:----------------------------|
 | **Utilizando a** | Plataforma de Comunicação   |
 | **eu, como**     | Gestor CPA                  |
-| **desejo**       | visualizar minha página informativa |
-| **para**         | identificar meus canais de comunicação |
+| **desejo**       | visualizar página informativa sobre os canais existentes |
+| **para**         | identificar canais de comunicação nos quais eu posso participar (membros do CPA podem participar de todos e público em geral apenas dos canais públicos) |
 
 **Critérios de Aceitação**:
 
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
+1. Os canais são listados corretamente
+1. Eu consigo entrar nos canais clicando neles
 
-### E2F1-H02: Utilizar Canal Restrito da CPA
+
+### E2F1-H02: Utilizar Canais Restritos do CPA
 
 |                  |                             |
 |-----------------:|:----------------------------|
 | **Utilizando a** | Plataforma de Comunicação   |
-| **eu, como**     | Gestor CPA                  |
-| **desejo**       | utilizar o canal restrito da CPA |
-| **para**         | conversar com a CONANDA e SNDCA |
+| **eu, como**     | Membro do CPA                  |
+| **desejo**       | utilizar os canais restritos da CPA |
+| **para**         | conversar com outros membros do CPA e conversar com representantes do CONANDA e SNDCA |
 
 **Critérios de Aceitação**:
 
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
+1. Como membro do CPA eu vejo os canais restritos
+1. Usuários comuns não tem acesso a ele
 
-### E2F1-H03: Gerenciar Canais da CPA
+
+### E2F1-H03: Gerenciar Canais do CPA
 
 |                  |                             |
 |-----------------:|:----------------------------|
 | **Utilizando a** | Plataforma de Comunicação   |
-| **eu, como**     | Gestor CPA                  |
+| **eu, como**     | Membro do CPA                  |
 | **desejo**       | gerenciar canais da CPA     |
-| **para**         | disponibilizar ambientes de comunicação para diferentes perfis da CPA |
+| **para**         | criar e disponibilizar ambientes de comunicação restritos aos membros do CPA ou abertos para o público em geral de acordo com os diferentes interesses do CPA |
 
 **Critérios de Aceitação**:
 
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
+1. Como membro do CPA eu consigo criar ou remover canais
 
-<!--
-### EmFoH-n: `<título da história>`
+
+### E2F1-H04: Acessar HOME de canais
 
 |                  |                             |
 |-----------------:|:----------------------------|
-| **Utilizando o** | `<nome do serviço>`         |
-| **eu, como**     | `<papel>`                   |
-| **desejo**       | `<descrição da história>`   |
-| **para que**     | `<valor da história>`       |
+| **Utilizando o** | Plataforma de Comunicação         |
+| **eu, como**     | usuário não membro do CPA                   |
+| **desejo**       | acessar os CANAIS de diálogo disponíveis   |
+| **para que**     | conhecer mais sobre a Plataforma de Comunicação e como participar desse ambiente       |
 
 **Critérios de Aceitação**:
 
-1. `<critério 1>`
-1. `<critério 2>`
-1. `<critério n>`
--->
+1. Usuários comuns acessam a listagem dos canais públicos
+
+
+
+
+### E2F1-H05: Utilizar canais públicos criados pelo CPA
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Plataforma de Comunicação         |
+| **eu, como**     | participante                   |
+| **desejo**       | utilizar os canais públicos existentes   |
+| **para que**     | participe dos debates realizados dentro dos canais       |
+
+**Critérios de Aceitação**:
+
+1. 1. Usuários comuns conseguem clicar e participar dos canais
+
+
+### E2F1-H06: Publicar conteúdos nos canais
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Plataforma de Comunicação         |
+| **eu, como**     | membro do cpa ou usuário                   |
+| **desejo**       | publicar conteúdos nos canais que tenho permissão   |
+| **para que**     | eu possa participar do debate       |
+
+**Critérios de Aceitação**:
+
+1. mensagem publicada com sucesso
+
+
+### E2F1-H07: Enviar mensagem direta a outros membros da Plataforma de Comunicação
+
+|                  |                             |
+|-----------------:|:----------------------------|
+| **Utilizando o** | Plataforma de Comunicação         |
+| **eu, como**     | membro da Plataforma (participante em algum dos canais)                   |
+| **desejo**       | enviar uma mensagem privada e direta para outro membro da Plataforma de Comunicação   |
+| **para que**     | estabelecer contato direto com outros membros e tornar o diálogo mais rápido e fácil, ampliando as possibilidades de comunicação       |
+
+**Critérios de Aceitação**:
+
+1. mensagem enviada com sucesso
+
+
+
+
+
+
+
