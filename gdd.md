@@ -33,6 +33,7 @@
 ## Referências de _benchmarking_
 
 * [Pol.is](https://pol.is/home)
+* [Ocupa](https://ocupa.org.br/conversas)
 
 ## Referências Teóricas
 
