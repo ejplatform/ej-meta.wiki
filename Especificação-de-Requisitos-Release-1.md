@@ -244,7 +244,7 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Contas     |
 | **eu, como**     | Visitante                   |
-| **desejo**       | acessar a PVPA com minha conta de rede social |
+| **desejo**       | Acessar a PVPA com minha conta de rede social |
 | **para**         | utilizar os recursos da plataforma |
 
 **Critérios de Aceitação**:
@@ -253,96 +253,26 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. Na página de Login deve existir um botão de integração com a rede social Facebook;
 1. Na página de Login deve existir um botão de integração com a rede social Twitter.
 
-### E1F2H-04: Visualizar Meu Perfil
+### E1F2H-04: Visualizar Perfil
 
 |                  |                             |
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Contas     |
 | **eu, como**     | Usuário                     |
-<<<<<<< HEAD
-| **desejo**       | visualizar meu perfil       |
-| **para**         | recordar quais informações adicionei na PVPA |
-
-**Critérios de Aceitação**:
-
-1. Deve apresentar a foto (avatar) do usuário do perfil;
-1. Deve apresentar o nome do usuário do perfil;
-1. Deve apresentar o papel do usuário do perfil;
-1. Deve apresentar o e-mail do usuário do perfil;
-1. Deve apresentar a cidade do usuário do perfil;
-1. Deve apresentar o estado do usuário do perfil;
-1. Deve apresentar o país do usuário do perfil;
-1. Deve apresentar a identidade de gênero do usuário do perfil;
-1. Deve apresentar a cor/raça do usuário do perfil;
-1. Deve apresentar o movimento ou partido do usuário do perfil;
-1. Deve apresentar a mini biografia do usuário do perfil;
-1. Deve disponibilizar o botão "Fazer Logout";
-1. Deve disponibilizar o botão "Deletar Perfil";
-=======
 | **desejo**       | visualizar minhas informações pessoais e dados sobre minha participação   |
 | **para que**     | acessar com facilidade os canais e as conversas em que estou participando       |
 
 **Critérios de Aceitação**:
 
 1. Deve visualizar a página de perfil com as informações pessoais, as conversas e canais que participo;
->>>>>>> 779dc06f331bdb4833ab094cc0b77b43b95ad2e3
 1. Deve seguir a identidade visual definida para a PVPA.
 
-### E1F2H-05: Atualizar Meu Perfil
+### E1F2H-05: Atualizar Perfil
 
 |                  |                             |
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Contas     |
 | **eu, como**     | Usuário                     |
-<<<<<<< HEAD
-| **desejo**       | atualizar as informações do meu perfil |
-| **para**         | corrigir ou modificar minhas informações defasadas |
-
-**Critérios de Aceitação**:
-
-1. O formulário para atualização deve possuir o campo "Foto" (avatar);
-1. O campo "foto" deve receber arquivos de imagem em JPG ou PNG;
-1. O campo "foto" deve receber arquivos de imagem de tamanho máximo de 2 MB;
-1. O formulário para atualização deve possuir o campo "Nome";
-1. O campo "Nome" não pode ser menor que 5 caracteres;
-1. O campo "Nome" não pode ser maior que 80 caracteres;
-1. O campo "Nome" deve ser obrigatório;
-1. O campo "Nome" deve conter apenas caracteres alfabéticos;
-1. O formulário para atualização deve possuir o campo "E-mail";
-1. O campo "E-mail" não pode ser menor que 5 caracteres;
-1. O campo "E-mail" não pode ser maior que 50 caracteres;
-1. O campo "E-mail" deve ser obrigatório;
-1. O campo "E-mail" deve ser único;
-1. O campo "E-mail" deve possuir máscara de e-mail (ex: `meu@email.com` é válido, `meuemail@.com` não);
-1. O formulário para atualização deve possuir o campo "Cidade";
-1. O campo "Cidade" deve conter apenas caracteres alfabéticos;
-1. O campo "Cidade" não pode ser menor que 3 caracteres;
-1. O campo "Cidade" não pode ser maior que 80 caracteres;
-1. O formulário para atualização deve possuir o campo "Estado";
-1. O campo "Estado" deve conter apenas caracteres alfabéticos;
-1. O campo "Estado" não pode ser menor que 2 caracteres;
-1. O campo "Estado" não pode ser maior que 50 caracteres;
-1. O formulário para atualização deve possuir o campo "País";
-1. O campo "País" deve conter apenas caracteres alfabéticos;
-1. O campo "País" não pode ser menor que 3 caracteres;
-1. O campo "País" não pode ser maior que 50 caracteres;
-1. O formulário para atualização deve possuir o campo "Identidade de Gênero";
-1. O campo "Identidade de Gênero" deve conter apenas caracteres alfabéticos;
-1. O campo "Identidade de Gênero" não pode ser menor que 3 caracteres;
-1. O campo "Identidade de Gênero" não pode ser maior que 30 caracteres;
-1. O formulário para atualização deve possuir o campo "Cor/Raça";
-1. O campo "Cor/Raça" deve conter apenas caracteres alfabéticos;
-1. O campo "Cor/Raça" não pode ser menor que 3 caracteres;
-1. O campo "Cor/Raça" não pode ser maior que 30 caracteres;
-1. O formulário para atualização deve possuir o campo "Movimento ou Partido";
-1. O campo "Movimento ou Partido" deve conter apenas caracteres alfabéticos;
-1. O campo "Movimento ou Partido" não pode ser menor que 2 caracteres;
-1. O campo "Movimento ou Partido" não pode ser maior que 30 caracteres;
-1. O formulário para atualização deve possuir o campo "Mini Biografia";
-1. O campo "Mini Biografia" não pode ser maior que 300 caracteres;
-
-> TODO: Se Cidade, Estado, País, Identidade de Gênero, Cor/Raça ou Movimento/Partido for restrita em uma lista de opções, deve atualizar os critérios de aceitação com a lista definida
-=======
 | **desejo**       | editar minhas informações pessoais   |
 | **para que**     | possa criar minha persona pública e completar os dados de perfil      |
 
@@ -351,7 +281,6 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 1. Os campos são editáveis quando o usário pede para editar
 1. Os campos estão salvando corretamente
 1. A informação atualizada do campo é exibida na página de perfil
->>>>>>> 779dc06f331bdb4833ab094cc0b77b43b95ad2e3
 
 ### E1F2H-06: Deletar Perfil
 
@@ -359,15 +288,6 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 |-----------------:|:----------------------------|
 | **Utilizando o** | Gerenciamento de Contas     |
 | **eu, como**     | Usuário                     |
-<<<<<<< HEAD
-| **desejo**       | remover meu registro da PVPA |
-| **para**         | desvincular as minhas informações da plataforma |
-
-**Critérios de Aceitação**:
-
-1. Deve possuir um conteúdo textual que descreve as consequências de remover o perfil;
-1. A confirmação de remoção deve ser a senha do usuário.
-=======
 | **desejo**       | deletar meu perfil   |
 | **para que**     | meu perfil não seja mais visível aos demais e eu não participe mais de canais e conversas       |
 
@@ -375,7 +295,6 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 
 1. Quando deletado meu usuário não aceita mais login
 
->>>>>>> 779dc06f331bdb4833ab094cc0b77b43b95ad2e3
 
 ### E1F3H-01: Criar Conversa
 
@@ -572,10 +491,3 @@ Histórias de usuário são descrições atômicas de uma determinada funcionali
 **Critérios de Aceitação**:
 
 1. mensagem enviada com sucesso
-
-
-
-
-
-
-
