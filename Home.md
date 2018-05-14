@@ -17,7 +17,7 @@ We are currently working on a generic version of EJplatform (for general organiz
 
 ### Etapa 1 - MVP genérico (até 11/junho)
 
-<especificar>
+especificar
 
 
 ## EJ for children and teenager
@@ -32,7 +32,6 @@ We are currently working on a generic version of EJplatform (for general organiz
 
 #### E-1: Plataforma de Participação Social
 
-|                          |                                   |
 |-------------------------:|:----------------------------------|
 | **Para**                 | SNDCA                             |
 | **que realizam**         | projetos de participação política para crianças e adolescentes |
@@ -43,7 +42,6 @@ We are currently working on a generic version of EJplatform (for general organiz
 
 #### E-2: Plataforma de Comunicação
 
-|                          |                                   |
 |-------------------------:|:----------------------------------|
 | **Para**                 | SNDCA                             |
 | **que realizam**         | projetos de participação política para crianças e adolescentes |
@@ -57,17 +55,17 @@ We are currently working on a generic version of EJplatform (for general organiz
 
 #### Etapa 0 - Montagem da equipe (até 5/março/2018)
 
-<descrever o processo>
+descrever o processo
 
 
 #### Etapa 1 - MVP Plataforma Virtual de Participação de Adolescentes (até 30/abril/2018)
 
-<descrever o processo e colocar o link>
+descrever o processo e colocar o link
 
 
 #### Etapa 2 - Plataforma com gamificação (até 2/julho/2018)
 
-<descrever o processo e colocar o link>
+descrever o processo e colocar o link
 
 
 
