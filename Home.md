@@ -32,6 +32,7 @@ especificar
 
 #### E-1: Plataforma de Participação Social
 
+|                          |                                   |
 |-------------------------:|:----------------------------------|
 | **Para**                 | SNDCA                             |
 | **que realizam**         | projetos de participação política para crianças e adolescentes |
@@ -42,6 +43,7 @@ especificar
 
 #### E-2: Plataforma de Comunicação
 
+|                          |                                   |
 |-------------------------:|:----------------------------------|
 | **Para**                 | SNDCA                             |
 | **que realizam**         | projetos de participação política para crianças e adolescentes |
