@@ -6,21 +6,34 @@ We are currently working on a generic version of EJplatform (for general organiz
 
 ## EJ Generic platform (english)
 
-* **ME-1**: Proporcionar uma ferramenta de participação e coleta de opiniões voltada a organizações e governos
-* **ME-2**: Estimular a diversidade de opinião, com salvaguardas para fenômenos de manipulação
+* **ME-1**: Provide a participation and opinions collection tool to be used from organizations and governments
+* **ME-2**: Stimulating diversity of opinion, with safeguards for manipulation phenomena
 
-### Etapa 0 - Criação do conceito
+### Etapa 0 - Concept creation
 
 * [Article about EJ (portuguese)](https://medium.com/cidades-democr%C3%A1ticas/o-novo-aplicativo-do-cidade-democr%C3%A1tica-7a9998f79750)
 * [Article about the profiles (portuguese)](https://medium.com/cidades-democr%C3%A1ticas/como-o-empurrando-juntos-vai-funcionar-entenda-os-perfis-que-criamos-40743ee33150#.c6eglos91)
 * Madrid documents [1](https://docs.google.com/document/d/1ldyrYyHROqBMy_5T7_aTFKECN7iqweBZkW7QwBhl29w) [2](https://docs.google.com/document/d/1bkU5b4iT4voVyu4V1NoY1L_zV7963sjcxbPO4hRSUWs) [3](https://docs.google.com/document/d/1AH8frKTRIO9vH8KZe4X-Z3UQ8hu8YDXMYqVV612H8ec)
 
-### Etapa 1 - MVP genérico (até 11/junho)
+### Stage 1 - Generic MVP (until 11/junho)
 
-especificar
+Sprint 1 - 30/april to 14/may  
+Sprint 2 - 14/may to 28/may  
+Sprint 3 - 28/may to 11/june  
 
+### Stage 2 - Gameficated platform
 
-## EJ for children and teenager (português)
+Sprint 1 - 11/june to 25/june  
+Sprint 2 - 25/june to 9/july  
+Sprint 3 - 9/july to 23/july  
+
+### Stage 3 - (to be defined)
+
+Sprint 1 - 23/july to 6/august  
+Sprint 2 - 6/august to 20/august  
+Sprint 3 - 20/august to 3/september  
+
+## EJ para crianças e adolescentes (for children and teenager) (português)
 
 ### Metas estratégicas
 
@@ -53,28 +66,30 @@ especificar
 | **onde satisfaz as MEs** | 1, 2, 3                           |
 
 
-### Etapas
+### Etapas  
 
-#### Etapa 0 - Montagem da equipe (até 5/março/2018)
+#### Etapa 0 - Montagem da equipe (de 05/fev até 05/março/2018)  
 
-descrever o processo
+descrever o processo  
 
 
 #### Etapa 1 - MVP Plataforma Virtual de Participação de Adolescentes (até 30/abril/2018)
 
-descrever o processo e colocar o link
+Sprint 1 - 05/mar a 19/mar  
+Sprint 2 - 19/mar a 02/abril  
+Sprint 3 - 02/abril a 16/abril  
+Srpint 4 - 16/abril a 30/abril  
 
+descrever o processo e colocar o link da entrega, prints etc
 
 #### Etapa 2 - Plataforma com gamificação (até 2/julho/2018)
 
-descrever o processo e colocar o link
+Sprint 1 - 11/junho to 25/junho  
+Sprint 2 - 25/junho to 9/julho  
+Sprint 3 - 9/julho to 23/julho  
 
 
-
-
-
-
-## (to organize)
+## Content to future organization (meetings, requisites etc)  
 
 **Frente Design**  
 [Reunião de briefing identidade visual, 8/março de 2018](Reunião-briefing-identidade-visual-EJ)  
