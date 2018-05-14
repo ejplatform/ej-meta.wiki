@@ -9,7 +9,7 @@ We are currently working on a generic version of EJplatform (for general organiz
 * **ME-1**: Provide a participation and opinions collection tool to be used from organizations and governments
 * **ME-2**: Stimulating diversity of opinion, with safeguards for manipulation phenomena
 
-### Etapa 0 - Concept creation
+### Stage 0 - Concept creation
 
 * [Article about EJ (portuguese)](https://medium.com/cidades-democr%C3%A1ticas/o-novo-aplicativo-do-cidade-democr%C3%A1tica-7a9998f79750)
 * [Article about the profiles (portuguese)](https://medium.com/cidades-democr%C3%A1ticas/como-o-empurrando-juntos-vai-funcionar-entenda-os-perfis-que-criamos-40743ee33150#.c6eglos91)
