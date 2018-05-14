@@ -4,7 +4,7 @@ This is the EJ Platform main repository. EJ is the short for "Empurrando Juntos"
 
 We are currently working on a generic version of EJplatform (for general organizations and local governments) and an specific application for children and teenager public policies.
 
-## EJ Generic platform
+## EJ Generic platform (english)
 
 * **ME-1**: Proporcionar uma ferramenta de participação e coleta de opiniões voltada a organizações e governos
 * **ME-2**: Estimular a diversidade de opinião, com salvaguardas para fenômenos de manipulação
@@ -20,7 +20,7 @@ We are currently working on a generic version of EJplatform (for general organiz
 especificar
 
 
-## EJ for children and teenager
+## EJ for children and teenager (português)
 
 ### Metas estratégicas
 
